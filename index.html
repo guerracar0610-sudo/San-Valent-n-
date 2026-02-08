@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Una sorpresa para ti ❤️</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    color: white;
+}
+.container {
+    background: rgba(0,0,0,0.4);
+    padding: 30px;
+    border-radius: 15px;
+}
+button {
+    background-color: white;
+    color: #ff4b7d;
+    border: none;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+button:hover {
+    background-color: #ffe6ec;
+}
+.hidden {
+    display: none;
+    margin-top: 20px;
+    font-size: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Tengo algo que preguntarte... 💕</h1>
+    <button onclick="mostrarMensaje()">Haz clic aquí</button>
+    <div id="mensaje" class="hidden">
+        🌹 Desde que te conocí mi mundo es más bonito.
+        <br><br>
+        ¿Quieres ser mi San Valentín? ❤️
+    </div>
+</div>
+
+<script>
+function mostrarMensaje() {
+    document.getElementById("mensaje").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
